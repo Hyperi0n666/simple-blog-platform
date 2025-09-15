@@ -1,10 +1,10 @@
 # Branching Report
 
 ## Merge Statistics
-- Total number of merges: [count]
-- Fast-forward merges: [count]
-- 3-way merges: [count]
-- Merges with conflicts: [count]
+- Total number of merges: 3
+- Fast-forward merges: 0
+- 3-way merges: 3
+- Merges with conflicts: 1
 
 ## Branch History
 *   76172e0 (HEAD -> main, origin/main) Merge branch 'documentation'
@@ -25,4 +25,4 @@
 * 62e8e98 Initial project setup
 
 ## Lessons Learned
-"Я узнал, что слияние с конфликтами требует внимательного ручного разрешения, а fast-forward — это простой способ интеграции, когда основная ветка не изменилась. Также понял важность своевременного обновления веток, чтобы минимизировать конфликты."
+Я узнал, что слияние с конфликтами требует внимательного ручного разрешения, а fast-forward — это простой способ интеграции, когда основная ветка не изменилась. Также понял важность своевременного обновления веток, чтобы минимизировать конфликты.
